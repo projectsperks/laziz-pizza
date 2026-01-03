@@ -1,0 +1,128 @@
+<%- include('partials/header') %>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="hero-container">
+        <div class="hero-content">
+          <h1 class="hero-title"><%= tagline %></h1>
+          <p class="hero-subtitle">Delicious flavors at fantastic prices. One of India's fastest-growing pizza chains with 200+ outlets nationwide.</p>
+          <div class="hero-buttons">
+            <a href="/menu" class="btn btn-primary">Order Now</a>
+            <a href="/contact" class="btn btn-secondary">Visit Store</a>
+          </div>
+          <div class="trust-badge">
+            <i class="fas fa-check-circle"></i>
+            <span>200+ Outlets Across India</span>
+          </div>
+        </div>
+        <div class="hero-image">
+          <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=600&h=400&fit=crop" alt="Delicious Laziz Pizza" class="pizza-hero">
+          <div class="floating-elements">
+            <div class="floating-pizza">
+              <img src="https://images.unsplash.com/photo-1574071318508-1cdbab80d002?w=100&h=100&fit=crop" alt="Pizza slice">
+            </div>
+            <div class="floating-price">
+              <span class="price-tag">₹199</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features">
+      <div class="container">
+        <div class="features-grid">
+          <div class="feature-card">
+            <i class="fas fa-clock feature-icon"></i>
+            <h3>Fast Delivery</h3>
+            <p>Quick and hot delivery to your doorstep</p>
+          </div>
+          <div class="feature-card">
+            <i class="fas fa-utensils feature-icon"></i>
+            <h3>Fresh Ingredients</h3>
+            <p>Quality ingredients for authentic taste</p>
+          </div>
+          <div class="feature-card">
+            <i class="fas fa-tags feature-icon"></i>
+            <h3>Affordable Prices</h3>
+            <p>Great taste at amazing prices</p>
+          </div>
+          <div class="feature-card">
+            <i class="fas fa-smile feature-icon"></i>
+            <h3>Customer Favorite</h3>
+            <p>Millions of happy customers nationwide</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials">
+      <div class="container">
+        <h2 class="section-title">What Our Customers Say</h2>
+        <div class="testimonials-grid">
+          <div class="testimonial-card">
+            <div class="testimonial-content">
+              <p>"Amazing pizzas at such affordable prices! The taste is incredible and delivery is always on time."</p>
+              <div class="testimonial-author">
+                <div class="author-avatar">R</div>
+                <div>
+                  <h4>Rahul Sharma</h4>
+                  <span>Mumbai</span>
+                </div>
+              </div>
+            </div>
+            <div class="testimonial-rating">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <div class="testimonial-content">
+              <p>"Laziz Pizza has become our family favorite. The quality and service are outstanding!"</p>
+              <div class="testimonial-author">
+                <div class="author-avatar">P</div>
+                <div>
+                  <h4>Priya Patel</h4>
+                  <span>Delhi</span>
+                </div>
+              </div>
+            </div>
+            <div class="testimonial-rating">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <div class="testimonial-content">
+              <p>"Best pizza chain in India! Affordable prices and delicious food. Highly recommended!"</p>
+              <div class="testimonial-author">
+                <div class="author-avatar">A</div>
+                <div>
+                  <h4>Amit Kumar</h4>
+                  <span>Bangalore</span>
+                </div>
+              </div>
+            </div>
+            <div class="testimonial-rating">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+<%- include('partials/footer') %>

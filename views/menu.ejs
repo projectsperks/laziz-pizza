@@ -1,0 +1,38 @@
+<%- include('partials/header') %>
+
+  <main>
+    <section class="menu-hero">
+      <div class="container">
+        <h1 class="section-title">Our Menu</h1>
+        <p class="section-subtitle">Discover our delicious range of pizzas, combos, and sides at amazing prices</p>
+      </div>
+    </section>
+
+    <section class="menu-content">
+      <div class="container">
+        <% Object.keys(menu).forEach(category => { %>
+          <% if (menu[category].length > 0) { %>
+            <div class="menu-category">
+              <h2 class="category-title"><%= category %></h2>
+              <div class="menu-grid">
+                <% menu[category].forEach(item => { %>
+                  <div class="menu-card">
+                    <div class="menu-image">
+                      <img src="<%= item.image %>" alt="<%= item.name %>" class="menu-img">
+                    </div>
+                    <div class="menu-details">
+                      <h3 class="menu-name"><%= item.name %></h3>
+                      <p class="menu-description"><%= item.description %></p>
+                      <div class="menu-price">₹<%= item.price %></div>
+                    </div>
+                  </div>
+                <% }); %>
+              </div>
+            </div>
+          <% } %>
+        <% }); %>
+      </div>
+    </section>
+  </main>
+
+<%- include('partials/footer') %>
